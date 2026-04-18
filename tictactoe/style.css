@@ -1,0 +1,66 @@
+body {
+    background-color: #f0f0f0; /* Light gray background */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h2 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    color: #555;
+}
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 150px);
+    grid-template-rows: repeat(3, 150px);
+    gap: 5px;
+    background-color: #333; /* Board background */
+    padding: 10px;
+    border-radius: 10px;
+}
+.board div {
+    background-color: #fff; /* Cell background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2em;
+    cursor: pointer;
+    border-radius: 5px;
+    user-select: none;
+    transition: background-color 0.3s;
+}
+.board div:hover {
+    background-color: #eee;
+}
+.reset {
+    padding: 10px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: #7380ec; /* nice blue */
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: all 0.2s ease;
+    margin-top: 20px;
+}
+
+.reset:hover {
+    background-color: #5a66c7; /* slightly darker on hover */
+    transform: translateY(-2px);
+    box-shadow: 0 6px 8px rgba(0,0,0,0.3);
+}
+
+.reset:active {
+    transform: translateY(1px);
+    box-shadow: 0 3px 4px rgba(0,0,0,0.2);
+}
